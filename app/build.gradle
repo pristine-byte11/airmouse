@@ -1,6 +1,0 @@
-plugins { id 'com.android.application' }
-android {
-  namespace 'id.airmouse'
-  compileSdk 34
-  defaultConfig { applicationId 'id.airmouse'; minSdk 28; targetSdk 34; versionCode 1; versionName '1.0' }
-}
